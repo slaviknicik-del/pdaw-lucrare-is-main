@@ -59,3 +59,66 @@ body {
   border-color: #16425b;
 }
 
+.field input.invalid {
+  border-color: #e63946; /* красная рамка при ошибке */
+}
+
+.error {
+  display: none;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #e63946;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  color: #16425b;
+  background: #f4a259;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(0.95);
+}
+
+.btn-clear {
+  background: #e3e8ec;
+}
+
+.result {
+  display: none;
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.result-value {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.result-verdict {
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.result.low {
+  background: #2a9d8f;
+}
+
+.result.normal {
+  background: #e9a03b;
+}
+
+.result.high {
+  background: #c0392b;
+}
