@@ -1,24 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Клиника Лабута</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinica Labuta</title>
+  <link rel="stylesheet" href="pdaw.css">
 </head>
 <body>
+  <div class="card">
+    <h1 id="title">🐶Clinica Labuta </h1>
+    <p id="subtitle">Калькулятор дозы витаминов</p>
 
-  <h1>Клиника Лабута 🐶</h1>
-  <p>Калькулятор дозы витаминов</p>
+    <div class="field">
+      <label for="weight">Вес животного, кг</label>
+      <input type="text" id="weight" placeholder="например 12">
+      <div class="error" id="weightError">Вес должен быть от 1 до 80 кг</div>
+    </div>
 
-  <label>Вес животного (кг):</label><br>
-  <input type="number" id="weight" placeholder="например 12"><br><br>
+    <div class="field">
+      <label for="dose">Доза на кг, мг</label>
+      <input type="text" id="dose" placeholder="например 10">
+      <div class="error" id="doseError">Доза должна быть от 1 до 50 мг</div>
+    </div>
 
-  <label>Доза на кг (мг):</label><br>
-  <input type="number" id="dose" placeholder="например 10"><br><br>
+    <button id="calcBtn" class="btn">Рассчитать</button>
+    <button id="clearBtn" class="btn btn-clear">Очистить</button>
 
-  <button>Рассчитать</button>
-  <button>Очистить</button>
+    <div class="result" id="result">
+      <div class="result-value" id="resultValue"></div>
+      <div class="result-verdict" id="resultVerdict"></div>
+    </div>
+  </div>
 
-  <p id="result"></p>
-
+  <script src="pdaw.js"></script>
 </body>
 </html>
